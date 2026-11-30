@@ -378,5 +378,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Plan_of_partition_with_economic_union_-_Annex_A.pdf",
   "lic": "Pubblico dominio",
   "licurl": ""
+ },
+ "manovra-settimana-dei-voti": {
+  "file": "assets/foto/manovra-settimana-dei-voti.jpg",
+  "w": 960,
+  "h": 1053,
+  "cap": "Palazzo Montecitorio, sede della Camera dei deputati, dove la commissione Bilancio vota gli emendamenti alla manovra.",
+  "artist": "DellaGherardesca",
+  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
  }
 }
