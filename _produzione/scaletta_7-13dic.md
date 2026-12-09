@@ -17,3 +17,7 @@ Alternative: Israele (governo Eisenkot), seguito condono dopo il voto in commiss
 - Temi italiani: aprire con una frase che dica subito cosa cambia per chi guarda (non con i numeri). Da applicare dal video di sabato 12 (Codice della strada).
 - TikTok: aggancio più forte nei primi 2 secondi (domanda o dato sorprendente a schermo).
 - Instagram non è collegato a Metricool.
+
+## Da riprendere lunedì 14/12 con l'utente
+- Contatore visite del sito: Metricool (codice di tracciamento, verificare cookie/banner) oppure GoatCounter.
+- LinkedIn: pagina ParrhesIA da creare (utente), collegamento a Metricool, poi nelle consegne carosello in PDF e testo LinkedIn.
