@@ -11,3 +11,9 @@
 | Dom 13 | Storia: 12 dicembre 1969, la strage di piazza Fontana (57 anni) | Anniversario |
 
 Alternative: Israele (governo Eisenkot), seguito condono dopo il voto in commissione.
+
+## Indicazioni dai dati (Metricool, 9/12) — approvate dall'utente
+- Domenica: resta la storia (Pearl Harbor 6.111 visualizzazioni su Facebook).
+- Temi italiani: aprire con una frase che dica subito cosa cambia per chi guarda (non con i numeri). Da applicare dal video di sabato 12 (Codice della strada).
+- TikTok: aggancio più forte nei primi 2 secondi (domanda o dato sorprendente a schermo).
+- Instagram non è collegato a Metricool.
