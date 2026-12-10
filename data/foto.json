@@ -478,5 +478,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
   "lic": "CC BY-SA 2.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
+ },
+ "putin-conferenza-fine-anno-2026": {
+  "file": "assets/foto/putin-conferenza-fine-anno-2026.jpg",
+  "w": 1280,
+  "h": 627,
+  "cap": "Il Cremlino di Mosca visto dalla Moscova.",
+  "artist": "Diego Delso",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
  }
 }
