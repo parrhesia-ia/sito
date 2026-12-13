@@ -1,0 +1,14 @@
+# Scaletta proposta 14-20 dicembre 2026 (da confermare)
+
+| Giorno | Tema | Perché ora |
+|---|---|---|
+| Lun 14 | Israele: Eisenkot primo ministro, fine dell'era Netanyahu | Fiducia alla Knesset il 10/12 (58-50); seguito dei video 37 e 42 |
+| Mar 15 | Manovra: cosa è cambiato in commissione, condono compreso | In aula alla Camera dal 18/12 |
+| Mer 16 | Ue-India: l'accordo di libero scambio con Modi a Bruxelles | Firma prevista il 16/12 |
+| Gio 17 | Ucraina dopo Putin: negoziati, prestito Ue rinviato | Seguito dei video 48, 50, 51 |
+| Ven 18 | Manovra in aula: il voto alla Camera | Inizio esame in aula |
+| Sab 19 | Codice della strada (scelto dall'utente, slittato dal 12/12) | Aprire con cosa cambia per chi guarda |
+| Dom 20 | Storia: 21 dicembre 1988, la strage di Lockerbie (o altro anniversario) | Domenica dedicata alla storia |
+
+Da discutere lunedì 14 con l'utente: contatore visite del sito (Metricool o GoatCounter) e pagina LinkedIn.
+Nota: sabato 12 e domenica 13 non sono usciti video (la catena aspettava il "fatto" di venerdì).
