@@ -10,5 +10,5 @@
 | Sab 19 | Codice della strada (scelto dall'utente, slittato dal 12/12) | Aprire con cosa cambia per chi guarda |
 | Dom 20 | Storia: 21 dicembre 1988, la strage di Lockerbie (o altro anniversario) | Domenica dedicata alla storia |
 
-Da discutere lunedì 14 con l'utente: contatore visite del sito (Metricool o GoatCounter) e pagina LinkedIn.
+Scaletta confermata dall'utente (14/12). Da decidere: pagina LinkedIn nel weekend 19-20/12 (utente); contatore visite del sito ancora aperto.
 Nota: sabato 12 e domenica 13 non sono usciti video (la catena aspettava il "fatto" di venerdì).
