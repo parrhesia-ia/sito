@@ -11,3 +11,9 @@
 | Dom 27 | Storia: 27 dicembre 1947, la firma della Costituzione italiana | Domenica dedicata alla storia; 79 anni |
 
 Da decidere: pagina LinkedIn (era prevista per il weekend 19-20/12); contatore visite del sito (ne riparliamo lunedì 21).
+
+## Video speciale confermato dall'utente (22/12): "Manovra, è legge"
+- Uscita il giorno del sì definitivo del Senato (data da verificare, di solito tra il 28 e il 30/12); sostituisce il tema previsto quel giorno.
+- Taglio: "l'ultima manovra prima delle elezioni" (non "l'ultima del governo Meloni": è una previsione).
+- Struttura: hook in 2 secondi; il conto in tasca con 3-4 profili concreti (dipendente 55mila euro, famiglia con neonato, Quota 64, cartelle); bilancio di legislatura delle manovre Meloni 2022-2026 con numeri e timeline (Irpef, cuneo, deficit, pensioni); giudizi di governo, opposizioni, Upb, Banca d'Italia, Corte dei conti; domanda finale. Circa 2 minuti, carosello dedicato, articolo-guida più lungo.
+- Ricerca sul bilancio di legislatura da preparare in anticipo (cartella /home/claude/manovra_legge).
