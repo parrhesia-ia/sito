@@ -1,0 +1,22 @@
+
+# ---- testa delle slide (ricostruita il 23/12/2026)
+GOLD = (232, 182, 50); BLUE = (66, 133, 244); GREEN = (52, 168, 83)
+slides = []
+def boxes(d, items, y0=230, h=270, gap=20, hs=46, ts=32):
+    y = y0
+    for t, txt, col in items:
+        d.rounded_rectangle([64, y, W - 64, y + h], radius=16, fill=BG2, outline=col, width=3)
+        d.text((100, y + 30), t, font=F(BLACK, hs), fill=col)
+        para(d, 100, y + 40 + hs, txt, F(ISB, ts), INK, W - 200, 1.3)
+        y += h + gap
+
+def domanda7(q):
+    im = Image.new("RGB", (W, H), RED); d = ImageDraw.Draw(im)
+    d.text((64, 70), "LA DOMANDA DI", font=F(XB, 54), fill=(20, 20, 20))
+    d.text((64, 120), "PARRHESIA", font=F(BLACK, 120), fill=(250, 240, 236))
+    d.text((W - 160, 700), "?", font=F(BLACK, 900), fill=(196, 30, 30), anchor="mm")
+    para(d, 64, 520, q, F(BLACK, 78), (250, 240, 236), W - 128, 1.12)
+    d.line([64, H - 200, W - 64, H - 200], fill=(240, 120, 110), width=2)
+    para(d, 64, H - 175, "Scrivilo nei commenti: leggiamo tutto, e le risposte più interessanti finiscono nel prossimo video.", F(ISB, 28), (250, 230, 226), W - 260, 1.3)
+    d.text((W - 64, H - 80), f"7/{N}", font=F(BOLD, 36), fill=(250, 230, 226), anchor="ra")
+    return im
