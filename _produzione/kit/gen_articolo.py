@@ -22,6 +22,7 @@ def foto(slug, src, ox, oy, cap, artist, page, lic, licurl):
     return out
 
 def _testo(h):
+    h = re.sub(r"</b><span>", " · ", h); h = re.sub(r'<div class="stat">', "• ", h)
     h = re.sub(r"<li>", "• ", h); h = re.sub(r"</(p|li|h2|div)>", "\n", h)
     h = re.sub(r'<span class="num">(\d+)</span>', r"\1. ", h)
     h = re.sub(r"<[^>]+>", "", h); h = html.unescape(h)
