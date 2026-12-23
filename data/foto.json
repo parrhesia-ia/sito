@@ -1,592 +1,602 @@
 {
- "legge-elettorale-stabilicum": {
-  "file": "assets/foto/legge-elettorale-stabilicum.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati.",
-  "artist": "Alexkom000",
-  "page": "https://commons.wikimedia.org/wiki/File:2024-10-11_Rome,_Palazzo_Montecitorio.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0"
- },
- "dazi-smoot-hawley-1930": {
-  "file": "assets/foto/dazi-smoot-hawley-1930.jpg",
-  "w": 1600,
-  "h": 1284,
-  "cap": "Willis Hawley e Reed Smoot, i due promotori della legge, nell'aprile 1929.",
-  "artist": "National Photo Company Collection",
-  "page": "https://commons.wikimedia.org/wiki/File:Rep._W.C._Hawley,_Reed_Smoot,_4-11-29_LCCN2016843632.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "taiwan-in-60-secondi": {
-  "file": "assets/foto/taiwan-in-60-secondi.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "Lo Stretto di Taiwan di notte, visto dalla Stazione Spaziale Internazionale: le luci della costa cinese e quelle di Taiwan, separate dal mare.",
-  "artist": "NASA Johnson Space Center",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Taiwan_Strait_separates_China%27s_southeast_coast_from_Taiwan_(iss072e435710).jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "groenlandia-perche-tutti-la-vogliono": {
-  "file": "assets/foto/groenlandia-perche-tutti-la-vogliono.jpg",
-  "w": 1280,
-  "h": 914,
-  "cap": "Iceberg nel fiordo di Ilulissat, nella Groenlandia occidentale.",
-  "artist": "Quintin Soloviev",
-  "page": "https://commons.wikimedia.org/wiki/File:Ilulissat_Icefjord.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0"
- },
- "suez-canale-crisi-1956": {
-  "file": "assets/foto/suez-canale-crisi-1956.jpg",
-  "w": 1600,
-  "h": 1107,
-  "cap": "Il canale di Suez visto dalla Stazione Spaziale Internazionale nel 2021, durante il blocco della nave Ever Given.",
-  "artist": "NASA JSC ISS image library",
-  "page": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "decreto-cortei-costituzionale": {
-  "file": "assets/foto/decreto-cortei-costituzionale.jpg",
-  "w": 1600,
-  "h": 1083,
-  "cap": "Palazzo Chigi, a Roma, sede della presidenza del Consiglio dei ministri.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0"
- },
- "italia-non-arriva-a-fine-mese": {
-  "file": "assets/foto/italia-non-arriva-a-fine-mese.jpg",
-  "w": 1600,
-  "h": 1068,
-  "cap": "Piazza del Duomo a Milano, punto di partenza del corteo del 17 ottobre. Foto d'archivio, non della giornata.",
-  "artist": "Leonhard Lenz",
-  "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_Milano_2022-09-28_02.jpg",
-  "lic": "CC0",
-  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
- },
- "brasile-ballottaggio-lula": {
-  "file": "assets/foto/brasile-ballottaggio-lula.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "Il Palácio do Planalto a Brasília, sede della presidenza della Repubblica del Brasile.",
-  "artist": "Senado Federal",
-  "page": "https://commons.wikimedia.org/wiki/File:Fachada_do_Pal%C3%A1cio_do_Planalto.jpg",
-  "lic": "CC BY 2.0",
-  "licurl": "https://creativecommons.org/licenses/by/2.0"
- },
- "israele-al-voto-netanyahu-eisenkot": {
-  "file": "assets/foto/israele-al-voto-netanyahu-eisenkot.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "La Knesset, il Parlamento israeliano, a Gerusalemme.",
-  "artist": "utente Flickr",
-  "page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404889170).jpg",
-  "lic": "CC0",
-  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
- },
- "marcia-su-roma-1922": {
-  "file": "assets/foto/marcia-su-roma-1922.jpg",
-  "w": 1600,
-  "h": 1094,
-  "cap": "Folla in piazza del Quirinale, a Roma, nei giorni della Marcia su Roma (ottobre 1922).",
-  "artist": "autore sconosciuto",
-  "page": "https://commons.wikimedia.org/wiki/File:March_on_Rome_1922_-_Quirinale.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "legge-elettorale-ricorsi-consulta": {
-  "file": "assets/foto/legge-elettorale-ricorsi-consulta.jpg",
-  "w": 1600,
-  "h": 772,
-  "cap": "Palazzo della Consulta, a Roma, sede della Corte costituzionale.",
-  "artist": "Jastrow",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_della_Consulta_Roma_2006.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "midterm-usa-2026-perche-ci-riguarda": {
-  "file": "assets/foto/midterm-usa-2026-perche-ci-riguarda.jpg",
-  "w": 1600,
-  "h": 686,
-  "cap": "Il Campidoglio di Washington, sede del Congresso degli Stati Uniti.",
-  "artist": "Noclip",
-  "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "israele-dopo-il-voto-nessuna-maggioranza": {
-  "file": "assets/foto/israele-dopo-il-voto-nessuna-maggioranza.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "Il presidente israeliano Isaac Herzog, a cui spetta affidare l'incarico di formare il governo.",
-  "artist": "Amos Ben Gershom (GPO)",
-  "page": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog,_April_2022_(GPOABG_9362).jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "4-novembre-1918-perche-e-festa": {
-  "file": "assets/foto/4-novembre-1918-perche-e-festa.jpg",
-  "w": 1600,
-  "h": 932,
-  "cap": "Villa Giusti, a Padova, dove il 3 novembre 1918 fu firmato l'armistizio con l'Austria-Ungheria.",
-  "artist": "Red Foxes",
-  "page": "https://commons.wikimedia.org/wiki/File:Villa_Giusti,_Padova.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "midterm-2026-vincono-i-democratici": {
-  "file": "assets/foto/midterm-2026-vincono-i-democratici.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "Hakeem Jeffries, leader dei democratici alla Camera dei rappresentanti.",
-  "artist": "Congresso degli Stati Uniti",
-  "page": "https://commons.wikimedia.org/wiki/File:Hakeem_Jeffries_official_portrait_(cropped).jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "manovra-2027-in-3-punti": {
-  "file": "assets/foto/manovra-2027-in-3-punti.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "Giancarlo Giorgetti, ministro dell'Economia, al giuramento del governo Meloni al Quirinale nel 2022.",
-  "artist": "Presidenza della Repubblica (Quirinale)",
-  "page": "https://commons.wikimedia.org/wiki/File:Giancarlo_Giorgetti_-_Quirinale_2022.jpg",
-  "lic": "Attribuzione",
-  "licurl": ""
- },
- "ucraina-settimana-dei-negoziati": {
-  "file": "assets/foto/ucraina-settimana-dei-negoziati.jpg",
-  "w": 1600,
-  "h": 855,
-  "cap": "La sede della NATO a Bruxelles, dove il 5 novembre si è discusso delle garanzie di sicurezza per l'Ucraina.",
-  "artist": "Ad Meskens",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "cop31-antalya-clima": {
-  "file": "assets/foto/cop31-antalya-clima.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "L'area dell'Expo di Antalya, in Turchia, dove si tiene la COP31.",
-  "artist": "Hendric Stattmann",
-  "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "muro-di-berlino-9-novembre-1989": {
-  "file": "assets/foto/muro-di-berlino-9-novembre-1989.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "Persone sul Muro davanti alla Porta di Brandeburgo, a Berlino, nel novembre 1989.",
-  "artist": "Sue Ream",
-  "page": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
-  "lic": "CC BY 3.0",
-  "licurl": "https://creativecommons.org/licenses/by/3.0/deed.it"
- },
- "israele-eisenkot-incarico-governo": {
-  "file": "assets/foto/israele-eisenkot-incarico-governo.jpg",
-  "w": 1600,
-  "h": 1068,
-  "cap": "Gadi Eisenkot, ex capo di stato maggiore israeliano e leader dell'opposizione.",
-  "artist": "Yahav Trudler",
-  "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "ucraina-abu-dhabi-cosa-e-uscito": {
-  "file": "assets/foto/ucraina-abu-dhabi-cosa-e-uscito.jpg",
-  "w": 1600,
-  "h": 1200,
-  "cap": "Abu Dhabi, la città degli Emirati Arabi Uniti che il 10 e 11 novembre 2026 ha ospitato i colloqui tra Russia, Ucraina e Stati Uniti.",
-  "artist": "FritzDaCat",
-  "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "manovra-2027-scontro-banche": {
-  "file": "assets/foto/manovra-2027-scontro-banche.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "Il grattacielo di Intesa Sanpaolo a Torino.",
-  "artist": "Fred Romero",
-  "page": "https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
-  "lic": "CC BY 2.0",
-  "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
- },
- "sciopero-generale-cgil-20-novembre": {
-  "file": "assets/foto/sciopero-generale-cgil-20-novembre.jpg",
-  "w": 1600,
-  "h": 1200,
-  "cap": "Una manifestazione della Cgil a Roma, in piazzale Ostiense, il 25 ottobre 2014 (foto d'archivio).",
-  "artist": "Lalupa",
-  "page": "https://commons.wikimedia.org/wiki/File:Q10_-_p_le_Ostiense_manifestazione_CGIL_del_25_ottobre_2014_P1060066.JPG",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "artico-nuova-frontiera": {
-  "file": "assets/foto/artico-nuova-frontiera.jpg",
-  "w": 1280,
-  "h": 853,
-  "cap": "Lastre di ghiaccio sciolto nel mare dei Ciukci, a nord dello stretto di Bering, durante la missione NASA ICESCAPE (luglio 2011).",
-  "artist": "NASA Goddard Space Flight Center",
-  "page": "https://commons.wikimedia.org/wiki/File:Sea_Ice_in_the_Chukchi_Sea_(7348953402).jpg",
-  "lic": "CC BY 2.0",
-  "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
- },
- "manovra-parlamento-scuola-sanita": {
-  "file": "assets/foto/manovra-parlamento-scuola-sanita.jpg",
-  "w": 1600,
-  "h": 1083,
-  "cap": "Palazzo Chigi, a Roma, dove il 13 novembre 2026 il governo ha incontrato i sindacati sulla legge di bilancio.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0"
- },
- "israele-eisenkot-governo-tre-strade": {
-  "file": "assets/foto/israele-eisenkot-governo-tre-strade.jpg",
-  "w": 1600,
-  "h": 1067,
-  "cap": "La Knesset, il Parlamento israeliano, a Gerusalemme.",
-  "artist": "utente Flickr",
-  "page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404889170).jpg",
-  "lic": "CC0",
-  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
- },
- "ucraina-europa-al-tavolo": {
-  "file": "assets/foto/ucraina-europa-al-tavolo.jpg",
-  "w": 1280,
-  "h": 579,
-  "cap": "Via Chreščatyk, la strada principale di Kiev (foto d'archivio, 2012).",
-  "artist": "Jorge Láscar",
-  "page": "https://commons.wikimedia.org/wiki/File:Khreshchatyk_St_(8600735613).jpg",
-  "lic": "CC BY 2.0",
-  "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
- },
- "bilancio-ue-2028-2034-chi-blocca": {
-  "file": "assets/foto/bilancio-ue-2028-2034-chi-blocca.jpg",
-  "w": 1280,
-  "h": 579,
-  "cap": "Via Chreščatyk a Kiev: il nuovo prestito Ue per il 2027 servirebbe anche a far funzionare lo Stato ucraino (foto d'archivio, 2012).",
-  "artist": "Jorge Láscar",
-  "page": "https://commons.wikimedia.org/wiki/File:Khreshchatyk_St_(8600735613).jpg",
-  "lic": "CC BY 2.0",
-  "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
- },
- "sciopero-cgil-20-novembre-com-e-andata": {
-  "file": "assets/foto/sciopero-cgil-20-novembre-com-e-andata.jpg",
-  "w": 1600,
-  "h": 1200,
-  "cap": "Una manifestazione della Cgil a Roma, in piazzale Ostiense, il 25 ottobre 2014 (foto d'archivio).",
-  "artist": "Lalupa",
-  "page": "https://commons.wikimedia.org/wiki/File:Q10_-_p_le_Ostiense_manifestazione_CGIL_del_25_ottobre_2014_P1060066.JPG",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "cop31-ai-supplementari": {
-  "file": "assets/foto/cop31-ai-supplementari.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "L'area dell'Expo di Antalya, in Turchia, sede della COP31.",
-  "artist": "Hendric Stattmann",
-  "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "kennedy-22-novembre-1963": {
-  "file": "assets/foto/kennedy-22-novembre-1963.jpg",
-  "w": 1280,
-  "h": 1013,
-  "cap": "Lyndon Johnson giura come presidente a bordo dell'Air Force One, a Dallas, il 22 novembre 1963, accanto a Jacqueline Kennedy.",
-  "artist": "Cecil Stoughton, Casa Bianca",
-  "page": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson_taking_the_oath_of_office,_November_1963.jpg",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "cop31-finita-senza-accordo": {
-  "file": "assets/foto/cop31-finita-senza-accordo.jpg",
-  "w": 1600,
-  "h": 1066,
-  "cap": "L'area dell'Expo di Antalya, in Turchia, sede della COP31.",
-  "artist": "Hendric Stattmann",
-  "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "manovra-condono-edilizio": {
-  "file": "assets/foto/manovra-condono-edilizio.jpg",
-  "w": 960,
-  "h": 1053,
-  "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "ucraina-squadra-europea-mandato": {
-  "file": "assets/foto/ucraina-squadra-europea-mandato.jpg",
-  "w": 1600,
-  "h": 855,
-  "cap": "La sede della NATO a Bruxelles: le garanzie di sicurezza per l'Ucraina si discutono nella coalizione dei volenterosi, in coordinamento con l'Alleanza.",
-  "artist": "Ad Meskens",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "vertice-ue-bilancio-ucraina": {
-  "file": "assets/foto/vertice-ue-bilancio-ucraina.jpg",
-  "w": 1280,
-  "h": 768,
-  "cap": "Bruxelles vista dal Mont des Arts.",
-  "artist": "Ank Kumar",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "israele-eisenkot-a-un-passo-dal-governo": {
-  "file": "assets/foto/israele-eisenkot-a-un-passo-dal-governo.jpg",
-  "w": 1600,
-  "h": 1068,
-  "cap": "Gadi Eisenkot, ex capo di stato maggiore israeliano, incaricato di formare il governo.",
-  "artist": "Yahav Trudler",
-  "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "province-ritorno-elezione-diretta": {
-  "file": "assets/foto/province-ritorno-elezione-diretta.jpg",
-  "w": 1600,
-  "h": 1083,
-  "cap": "Palazzo Chigi, a Roma, dove il 25 novembre 2026 il Consiglio dei ministri ha approvato la legge delega sugli enti locali.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0"
- },
- "29-novembre-1947-onu-partizione-palestina": {
-  "file": "assets/foto/29-novembre-1947-onu-partizione-palestina.jpg",
-  "w": 540,
-  "h": 1020,
-  "cap": "La mappa del piano di partizione allegata alla risoluzione 181 dell'Assemblea generale delle Nazioni Unite (Annex A), 29 novembre 1947.",
-  "artist": "Nazioni Unite",
-  "page": "https://commons.wikimedia.org/wiki/File:Plan_of_partition_with_economic_union_-_Annex_A.pdf",
-  "lic": "Pubblico dominio",
-  "licurl": ""
- },
- "manovra-settimana-dei-voti": {
-  "file": "assets/foto/manovra-settimana-dei-voti.jpg",
-  "w": 960,
-  "h": 1053,
-  "cap": "Palazzo Montecitorio, sede della Camera dei deputati, dove la commissione Bilancio vota gli emendamenti alla manovra.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "spagna-elezioni-29-novembre-vince-la-destra": {
-  "file": "assets/foto/spagna-elezioni-29-novembre-vince-la-destra.jpg",
-  "w": 1280,
-  "h": 854,
-  "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, sede del Congresso dei deputati, a Madrid.",
-  "artist": "Harvey Barrison",
-  "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
-  "lic": "CC BY-SA 2.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
- },
- "israele-eisenkot-governo-di-minoranza": {
-  "file": "assets/foto/israele-eisenkot-governo-di-minoranza.jpg",
-  "w": 1600,
-  "h": 1068,
-  "cap": "Gadi Eisenkot, incaricato di formare il nuovo governo israeliano.",
-  "artist": "Yahav Trudler",
-  "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "bilancio-ue-due-settimane-per-un-accordo": {
-  "file": "assets/foto/bilancio-ue-due-settimane-per-un-accordo.jpg",
-  "w": 1280,
-  "h": 768,
-  "cap": "Bruxelles vista dal Mont des Arts.",
-  "artist": "Ank Kumar",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "ucraina-europei-a-washington-prossimo-round": {
-  "file": "assets/foto/ucraina-europei-a-washington-prossimo-round.jpg",
-  "w": 1600,
-  "h": 855,
-  "cap": "Il quartier generale della Nato a Bruxelles.",
-  "artist": "Ad Meskens",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "condono-silenzio-assenso-vecchie-domande": {
-  "file": "assets/foto/condono-silenzio-assenso-vecchie-domande.jpg",
-  "w": 960,
-  "h": 1053,
-  "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "7-dicembre-1941-pearl-harbor-85-anni": {
-  "file": "assets/foto/7-dicembre-1941-pearl-harbor-85-anni.jpg",
-  "w": 1280,
-  "h": 1029,
-  "cap": "Battleship Row a Pearl Harbor dopo l'attacco del 7 dicembre 1941: al centro la corazzata Arizona in fiamme.",
-  "artist": "US Navy (NH 97378)",
-  "page": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_file2.JPG",
-  "lic": "Pubblico dominio",
-  "licurl": "https://creativecommons.org/publicdomain/mark/1.0/deed.it"
- },
- "manovra-settimana-decisiva-commissione": {
-  "file": "assets/foto/manovra-settimana-decisiva-commissione.jpg",
-  "w": 960,
-  "h": 1053,
-  "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "ucraina-europa-pronta-mosca-frena": {
-  "file": "assets/foto/ucraina-europa-pronta-mosca-frena.jpg",
-  "w": 1600,
-  "h": 855,
-  "cap": "Il quartier generale della Nato a Bruxelles. La Nato è tra i firmatari della dichiarazione del 4 dicembre.",
-  "artist": "Ad Meskens",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "spagna-popolari-vox-trattativa-governo": {
-  "file": "assets/foto/spagna-popolari-vox-trattativa-governo.jpg",
-  "w": 1280,
-  "h": 854,
-  "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, sede del Congresso dei deputati, a Madrid.",
-  "artist": "Harvey Barrison",
-  "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
-  "lic": "CC BY-SA 2.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
- },
- "putin-conferenza-fine-anno-2026": {
-  "file": "assets/foto/putin-conferenza-fine-anno-2026.jpg",
-  "w": 1280,
-  "h": 627,
-  "cap": "Il Cremlino di Mosca visto dalla Moscova.",
-  "artist": "Diego Delso",
-  "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "vertice-ue-bilancio-ucraina-rinviati-gennaio": {
-  "file": "assets/foto/vertice-ue-bilancio-ucraina-rinviati-gennaio.jpg",
-  "w": 1280,
-  "h": 768,
-  "cap": "Bruxelles vista dal Mont des Arts.",
-  "artist": "Ank Kumar",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "israele-eisenkot-primo-ministro-netanyahu-opposizione": {
-  "file": "assets/foto/israele-eisenkot-primo-ministro-netanyahu-opposizione.jpg",
-  "w": 1600,
-  "h": 1068,
-  "cap": "Gadi Eisenkot, nuovo primo ministro di Israele.",
-  "artist": "Yahav Trudler",
-  "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "manovra-accordo-condono-cosa-cambia": {
-  "file": "assets/foto/manovra-accordo-condono-cosa-cambia.jpg",
-  "w": 1600,
-  "h": 1083,
-  "cap": "Palazzo Chigi, a Roma, sede del governo.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "ue-india-accordo-libero-scambio-cosa-cambia": {
-  "file": "assets/foto/ue-india-accordo-libero-scambio-cosa-cambia.jpg",
-  "w": 1280,
-  "h": 768,
-  "cap": "Bruxelles vista dal Mont des Arts.",
-  "artist": "Ank Kumar",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "ucraina-tregua-natale-scambio-prigionieri": {
-  "file": "assets/foto/ucraina-tregua-natale-scambio-prigionieri.jpg",
-  "w": 1600,
-  "h": 855,
-  "cap": "Il quartier generale della Nato a Bruxelles.",
-  "artist": "Ad Meskens",
-  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "spagna-pp-vox-programma-o-ministeri": {
-  "file": "assets/foto/spagna-pp-vox-programma-o-ministeri.jpg",
-  "w": 1280,
-  "h": 854,
-  "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, a Madrid.",
-  "artist": "Harvey Barrison",
-  "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
-  "lic": "CC BY-SA 2.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
- },
- "nuovo-codice-della-strada-multe-consiglio-di-stato": {
-  "file": "assets/foto/nuovo-codice-della-strada-multe-consiglio-di-stato.jpg",
-  "w": 1280,
-  "h": 853,
-  "cap": "Un varco elettronico di accesso alla Ztl di Roma.",
-  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
-  "page": "https://commons.wikimedia.org/wiki/File:ZTL_Rome_04_2016_6062.JPG",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- },
- "lockerbie-pan-am-103-38-anni-processo": {
-  "file": "assets/foto/lockerbie-pan-am-103-38-anni-processo.jpg",
-  "w": 1280,
-  "h": 1920,
-  "cap": "Il memoriale per le vittime a terra del volo Pan Am 103, nello Sherwood Garden di Lockerbie.",
-  "artist": "Balon Greyjoy",
-  "page": "https://commons.wikimedia.org/wiki/File:20210815_Lockerbie_Memorial-8773.jpg",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
- },
- "manovra-2027-cosa-cambia-per-te-fiducia-camera": {
-  "file": "assets/foto/manovra-2027-cosa-cambia-per-te-fiducia-camera.jpg",
-  "w": 960,
-  "h": 1053,
-  "cap": "Palazzo Montecitorio, sede della Camera dei deputati.",
-  "artist": "DellaGherardesca",
-  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-  "lic": "CC BY 4.0",
-  "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
- },
- "ucraina-tregua-natale-regge-ponte-crimea-negoziati": {
-  "file": "assets/foto/ucraina-tregua-natale-regge-ponte-crimea-negoziati.jpg",
-  "w": 1280,
-  "h": 627,
-  "cap": "Il Cremlino di Mosca visto dalla Moscova.",
-  "artist": "Diego Delso",
-  "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
- }
+  "legge-elettorale-stabilicum": {
+    "file": "assets/foto/legge-elettorale-stabilicum.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati.",
+    "artist": "Alexkom000",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-10-11_Rome,_Palazzo_Montecitorio.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "dazi-smoot-hawley-1930": {
+    "file": "assets/foto/dazi-smoot-hawley-1930.jpg",
+    "w": 1600,
+    "h": 1284,
+    "cap": "Willis Hawley e Reed Smoot, i due promotori della legge, nell'aprile 1929.",
+    "artist": "National Photo Company Collection",
+    "page": "https://commons.wikimedia.org/wiki/File:Rep._W.C._Hawley,_Reed_Smoot,_4-11-29_LCCN2016843632.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "taiwan-in-60-secondi": {
+    "file": "assets/foto/taiwan-in-60-secondi.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "Lo Stretto di Taiwan di notte, visto dalla Stazione Spaziale Internazionale: le luci della costa cinese e quelle di Taiwan, separate dal mare.",
+    "artist": "NASA Johnson Space Center",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Taiwan_Strait_separates_China%27s_southeast_coast_from_Taiwan_(iss072e435710).jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "groenlandia-perche-tutti-la-vogliono": {
+    "file": "assets/foto/groenlandia-perche-tutti-la-vogliono.jpg",
+    "w": 1280,
+    "h": 914,
+    "cap": "Iceberg nel fiordo di Ilulissat, nella Groenlandia occidentale.",
+    "artist": "Quintin Soloviev",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilulissat_Icefjord.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "suez-canale-crisi-1956": {
+    "file": "assets/foto/suez-canale-crisi-1956.jpg",
+    "w": 1600,
+    "h": 1107,
+    "cap": "Il canale di Suez visto dalla Stazione Spaziale Internazionale nel 2021, durante il blocco della nave Ever Given.",
+    "artist": "NASA JSC ISS image library",
+    "page": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "decreto-cortei-costituzionale": {
+    "file": "assets/foto/decreto-cortei-costituzionale.jpg",
+    "w": 1600,
+    "h": 1083,
+    "cap": "Palazzo Chigi, a Roma, sede della presidenza del Consiglio dei ministri.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "italia-non-arriva-a-fine-mese": {
+    "file": "assets/foto/italia-non-arriva-a-fine-mese.jpg",
+    "w": 1600,
+    "h": 1068,
+    "cap": "Piazza del Duomo a Milano, punto di partenza del corteo del 17 ottobre. Foto d'archivio, non della giornata.",
+    "artist": "Leonhard Lenz",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_Milano_2022-09-28_02.jpg",
+    "lic": "CC0",
+    "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
+  },
+  "brasile-ballottaggio-lula": {
+    "file": "assets/foto/brasile-ballottaggio-lula.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "Il Palácio do Planalto a Brasília, sede della presidenza della Repubblica del Brasile.",
+    "artist": "Senado Federal",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_do_Pal%C3%A1cio_do_Planalto.jpg",
+    "lic": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "israele-al-voto-netanyahu-eisenkot": {
+    "file": "assets/foto/israele-al-voto-netanyahu-eisenkot.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "La Knesset, il Parlamento israeliano, a Gerusalemme.",
+    "artist": "utente Flickr",
+    "page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404889170).jpg",
+    "lic": "CC0",
+    "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
+  },
+  "marcia-su-roma-1922": {
+    "file": "assets/foto/marcia-su-roma-1922.jpg",
+    "w": 1600,
+    "h": 1094,
+    "cap": "Folla in piazza del Quirinale, a Roma, nei giorni della Marcia su Roma (ottobre 1922).",
+    "artist": "autore sconosciuto",
+    "page": "https://commons.wikimedia.org/wiki/File:March_on_Rome_1922_-_Quirinale.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "legge-elettorale-ricorsi-consulta": {
+    "file": "assets/foto/legge-elettorale-ricorsi-consulta.jpg",
+    "w": 1600,
+    "h": 772,
+    "cap": "Palazzo della Consulta, a Roma, sede della Corte costituzionale.",
+    "artist": "Jastrow",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_della_Consulta_Roma_2006.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "midterm-usa-2026-perche-ci-riguarda": {
+    "file": "assets/foto/midterm-usa-2026-perche-ci-riguarda.jpg",
+    "w": 1600,
+    "h": 686,
+    "cap": "Il Campidoglio di Washington, sede del Congresso degli Stati Uniti.",
+    "artist": "Noclip",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "israele-dopo-il-voto-nessuna-maggioranza": {
+    "file": "assets/foto/israele-dopo-il-voto-nessuna-maggioranza.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "Il presidente israeliano Isaac Herzog, a cui spetta affidare l'incarico di formare il governo.",
+    "artist": "Amos Ben Gershom (GPO)",
+    "page": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog,_April_2022_(GPOABG_9362).jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "4-novembre-1918-perche-e-festa": {
+    "file": "assets/foto/4-novembre-1918-perche-e-festa.jpg",
+    "w": 1600,
+    "h": 932,
+    "cap": "Villa Giusti, a Padova, dove il 3 novembre 1918 fu firmato l'armistizio con l'Austria-Ungheria.",
+    "artist": "Red Foxes",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Giusti,_Padova.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "midterm-2026-vincono-i-democratici": {
+    "file": "assets/foto/midterm-2026-vincono-i-democratici.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "Hakeem Jeffries, leader dei democratici alla Camera dei rappresentanti.",
+    "artist": "Congresso degli Stati Uniti",
+    "page": "https://commons.wikimedia.org/wiki/File:Hakeem_Jeffries_official_portrait_(cropped).jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "manovra-2027-in-3-punti": {
+    "file": "assets/foto/manovra-2027-in-3-punti.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "Giancarlo Giorgetti, ministro dell'Economia, al giuramento del governo Meloni al Quirinale nel 2022.",
+    "artist": "Presidenza della Repubblica (Quirinale)",
+    "page": "https://commons.wikimedia.org/wiki/File:Giancarlo_Giorgetti_-_Quirinale_2022.jpg",
+    "lic": "Attribuzione",
+    "licurl": ""
+  },
+  "ucraina-settimana-dei-negoziati": {
+    "file": "assets/foto/ucraina-settimana-dei-negoziati.jpg",
+    "w": 1600,
+    "h": 855,
+    "cap": "La sede della NATO a Bruxelles, dove il 5 novembre si è discusso delle garanzie di sicurezza per l'Ucraina.",
+    "artist": "Ad Meskens",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "cop31-antalya-clima": {
+    "file": "assets/foto/cop31-antalya-clima.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "L'area dell'Expo di Antalya, in Turchia, dove si tiene la COP31.",
+    "artist": "Hendric Stattmann",
+    "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "muro-di-berlino-9-novembre-1989": {
+    "file": "assets/foto/muro-di-berlino-9-novembre-1989.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "Persone sul Muro davanti alla Porta di Brandeburgo, a Berlino, nel novembre 1989.",
+    "artist": "Sue Ream",
+    "page": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+    "lic": "CC BY 3.0",
+    "licurl": "https://creativecommons.org/licenses/by/3.0/deed.it"
+  },
+  "israele-eisenkot-incarico-governo": {
+    "file": "assets/foto/israele-eisenkot-incarico-governo.jpg",
+    "w": 1600,
+    "h": 1068,
+    "cap": "Gadi Eisenkot, ex capo di stato maggiore israeliano e leader dell'opposizione.",
+    "artist": "Yahav Trudler",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "ucraina-abu-dhabi-cosa-e-uscito": {
+    "file": "assets/foto/ucraina-abu-dhabi-cosa-e-uscito.jpg",
+    "w": 1600,
+    "h": 1200,
+    "cap": "Abu Dhabi, la città degli Emirati Arabi Uniti che il 10 e 11 novembre 2026 ha ospitato i colloqui tra Russia, Ucraina e Stati Uniti.",
+    "artist": "FritzDaCat",
+    "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "manovra-2027-scontro-banche": {
+    "file": "assets/foto/manovra-2027-scontro-banche.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "Il grattacielo di Intesa Sanpaolo a Torino.",
+    "artist": "Fred Romero",
+    "page": "https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
+    "lic": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
+  },
+  "sciopero-generale-cgil-20-novembre": {
+    "file": "assets/foto/sciopero-generale-cgil-20-novembre.jpg",
+    "w": 1600,
+    "h": 1200,
+    "cap": "Una manifestazione della Cgil a Roma, in piazzale Ostiense, il 25 ottobre 2014 (foto d'archivio).",
+    "artist": "Lalupa",
+    "page": "https://commons.wikimedia.org/wiki/File:Q10_-_p_le_Ostiense_manifestazione_CGIL_del_25_ottobre_2014_P1060066.JPG",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "artico-nuova-frontiera": {
+    "file": "assets/foto/artico-nuova-frontiera.jpg",
+    "w": 1280,
+    "h": 853,
+    "cap": "Lastre di ghiaccio sciolto nel mare dei Ciukci, a nord dello stretto di Bering, durante la missione NASA ICESCAPE (luglio 2011).",
+    "artist": "NASA Goddard Space Flight Center",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_Ice_in_the_Chukchi_Sea_(7348953402).jpg",
+    "lic": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
+  },
+  "manovra-parlamento-scuola-sanita": {
+    "file": "assets/foto/manovra-parlamento-scuola-sanita.jpg",
+    "w": 1600,
+    "h": 1083,
+    "cap": "Palazzo Chigi, a Roma, dove il 13 novembre 2026 il governo ha incontrato i sindacati sulla legge di bilancio.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "israele-eisenkot-governo-tre-strade": {
+    "file": "assets/foto/israele-eisenkot-governo-tre-strade.jpg",
+    "w": 1600,
+    "h": 1067,
+    "cap": "La Knesset, il Parlamento israeliano, a Gerusalemme.",
+    "artist": "utente Flickr",
+    "page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404889170).jpg",
+    "lic": "CC0",
+    "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it"
+  },
+  "ucraina-europa-al-tavolo": {
+    "file": "assets/foto/ucraina-europa-al-tavolo.jpg",
+    "w": 1280,
+    "h": 579,
+    "cap": "Via Chreščatyk, la strada principale di Kiev (foto d'archivio, 2012).",
+    "artist": "Jorge Láscar",
+    "page": "https://commons.wikimedia.org/wiki/File:Khreshchatyk_St_(8600735613).jpg",
+    "lic": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
+  },
+  "bilancio-ue-2028-2034-chi-blocca": {
+    "file": "assets/foto/bilancio-ue-2028-2034-chi-blocca.jpg",
+    "w": 1280,
+    "h": 579,
+    "cap": "Via Chreščatyk a Kiev: il nuovo prestito Ue per il 2027 servirebbe anche a far funzionare lo Stato ucraino (foto d'archivio, 2012).",
+    "artist": "Jorge Láscar",
+    "page": "https://commons.wikimedia.org/wiki/File:Khreshchatyk_St_(8600735613).jpg",
+    "lic": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0/deed.it"
+  },
+  "sciopero-cgil-20-novembre-com-e-andata": {
+    "file": "assets/foto/sciopero-cgil-20-novembre-com-e-andata.jpg",
+    "w": 1600,
+    "h": 1200,
+    "cap": "Una manifestazione della Cgil a Roma, in piazzale Ostiense, il 25 ottobre 2014 (foto d'archivio).",
+    "artist": "Lalupa",
+    "page": "https://commons.wikimedia.org/wiki/File:Q10_-_p_le_Ostiense_manifestazione_CGIL_del_25_ottobre_2014_P1060066.JPG",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "cop31-ai-supplementari": {
+    "file": "assets/foto/cop31-ai-supplementari.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "L'area dell'Expo di Antalya, in Turchia, sede della COP31.",
+    "artist": "Hendric Stattmann",
+    "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "kennedy-22-novembre-1963": {
+    "file": "assets/foto/kennedy-22-novembre-1963.jpg",
+    "w": 1280,
+    "h": 1013,
+    "cap": "Lyndon Johnson giura come presidente a bordo dell'Air Force One, a Dallas, il 22 novembre 1963, accanto a Jacqueline Kennedy.",
+    "artist": "Cecil Stoughton, Casa Bianca",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson_taking_the_oath_of_office,_November_1963.jpg",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "cop31-finita-senza-accordo": {
+    "file": "assets/foto/cop31-finita-senza-accordo.jpg",
+    "w": 1600,
+    "h": 1066,
+    "cap": "L'area dell'Expo di Antalya, in Turchia, sede della COP31.",
+    "artist": "Hendric Stattmann",
+    "page": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "manovra-condono-edilizio": {
+    "file": "assets/foto/manovra-condono-edilizio.jpg",
+    "w": 960,
+    "h": 1053,
+    "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "ucraina-squadra-europea-mandato": {
+    "file": "assets/foto/ucraina-squadra-europea-mandato.jpg",
+    "w": 1600,
+    "h": 855,
+    "cap": "La sede della NATO a Bruxelles: le garanzie di sicurezza per l'Ucraina si discutono nella coalizione dei volenterosi, in coordinamento con l'Alleanza.",
+    "artist": "Ad Meskens",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "vertice-ue-bilancio-ucraina": {
+    "file": "assets/foto/vertice-ue-bilancio-ucraina.jpg",
+    "w": 1280,
+    "h": 768,
+    "cap": "Bruxelles vista dal Mont des Arts.",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "israele-eisenkot-a-un-passo-dal-governo": {
+    "file": "assets/foto/israele-eisenkot-a-un-passo-dal-governo.jpg",
+    "w": 1600,
+    "h": 1068,
+    "cap": "Gadi Eisenkot, ex capo di stato maggiore israeliano, incaricato di formare il governo.",
+    "artist": "Yahav Trudler",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "province-ritorno-elezione-diretta": {
+    "file": "assets/foto/province-ritorno-elezione-diretta.jpg",
+    "w": 1600,
+    "h": 1083,
+    "cap": "Palazzo Chigi, a Roma, dove il 25 novembre 2026 il Consiglio dei ministri ha approvato la legge delega sugli enti locali.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "29-novembre-1947-onu-partizione-palestina": {
+    "file": "assets/foto/29-novembre-1947-onu-partizione-palestina.jpg",
+    "w": 540,
+    "h": 1020,
+    "cap": "La mappa del piano di partizione allegata alla risoluzione 181 dell'Assemblea generale delle Nazioni Unite (Annex A), 29 novembre 1947.",
+    "artist": "Nazioni Unite",
+    "page": "https://commons.wikimedia.org/wiki/File:Plan_of_partition_with_economic_union_-_Annex_A.pdf",
+    "lic": "Pubblico dominio",
+    "licurl": ""
+  },
+  "manovra-settimana-dei-voti": {
+    "file": "assets/foto/manovra-settimana-dei-voti.jpg",
+    "w": 960,
+    "h": 1053,
+    "cap": "Palazzo Montecitorio, sede della Camera dei deputati, dove la commissione Bilancio vota gli emendamenti alla manovra.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "spagna-elezioni-29-novembre-vince-la-destra": {
+    "file": "assets/foto/spagna-elezioni-29-novembre-vince-la-destra.jpg",
+    "w": 1280,
+    "h": 854,
+    "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, sede del Congresso dei deputati, a Madrid.",
+    "artist": "Harvey Barrison",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
+    "lic": "CC BY-SA 2.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
+  },
+  "israele-eisenkot-governo-di-minoranza": {
+    "file": "assets/foto/israele-eisenkot-governo-di-minoranza.jpg",
+    "w": 1600,
+    "h": 1068,
+    "cap": "Gadi Eisenkot, incaricato di formare il nuovo governo israeliano.",
+    "artist": "Yahav Trudler",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "bilancio-ue-due-settimane-per-un-accordo": {
+    "file": "assets/foto/bilancio-ue-due-settimane-per-un-accordo.jpg",
+    "w": 1280,
+    "h": 768,
+    "cap": "Bruxelles vista dal Mont des Arts.",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "ucraina-europei-a-washington-prossimo-round": {
+    "file": "assets/foto/ucraina-europei-a-washington-prossimo-round.jpg",
+    "w": 1600,
+    "h": 855,
+    "cap": "Il quartier generale della Nato a Bruxelles.",
+    "artist": "Ad Meskens",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "condono-silenzio-assenso-vecchie-domande": {
+    "file": "assets/foto/condono-silenzio-assenso-vecchie-domande.jpg",
+    "w": 960,
+    "h": 1053,
+    "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "7-dicembre-1941-pearl-harbor-85-anni": {
+    "file": "assets/foto/7-dicembre-1941-pearl-harbor-85-anni.jpg",
+    "w": 1280,
+    "h": 1029,
+    "cap": "Battleship Row a Pearl Harbor dopo l'attacco del 7 dicembre 1941: al centro la corazzata Arizona in fiamme.",
+    "artist": "US Navy (NH 97378)",
+    "page": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_file2.JPG",
+    "lic": "Pubblico dominio",
+    "licurl": "https://creativecommons.org/publicdomain/mark/1.0/deed.it"
+  },
+  "manovra-settimana-decisiva-commissione": {
+    "file": "assets/foto/manovra-settimana-decisiva-commissione.jpg",
+    "w": 960,
+    "h": 1053,
+    "cap": "Palazzo Montecitorio, a Roma, sede della Camera dei deputati, dove la commissione Bilancio esamina la manovra.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "ucraina-europa-pronta-mosca-frena": {
+    "file": "assets/foto/ucraina-europa-pronta-mosca-frena.jpg",
+    "w": 1600,
+    "h": 855,
+    "cap": "Il quartier generale della Nato a Bruxelles. La Nato è tra i firmatari della dichiarazione del 4 dicembre.",
+    "artist": "Ad Meskens",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "spagna-popolari-vox-trattativa-governo": {
+    "file": "assets/foto/spagna-popolari-vox-trattativa-governo.jpg",
+    "w": 1280,
+    "h": 854,
+    "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, sede del Congresso dei deputati, a Madrid.",
+    "artist": "Harvey Barrison",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
+    "lic": "CC BY-SA 2.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
+  },
+  "putin-conferenza-fine-anno-2026": {
+    "file": "assets/foto/putin-conferenza-fine-anno-2026.jpg",
+    "w": 1280,
+    "h": 627,
+    "cap": "Il Cremlino di Mosca visto dalla Moscova.",
+    "artist": "Diego Delso",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "vertice-ue-bilancio-ucraina-rinviati-gennaio": {
+    "file": "assets/foto/vertice-ue-bilancio-ucraina-rinviati-gennaio.jpg",
+    "w": 1280,
+    "h": 768,
+    "cap": "Bruxelles vista dal Mont des Arts.",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "israele-eisenkot-primo-ministro-netanyahu-opposizione": {
+    "file": "assets/foto/israele-eisenkot-primo-ministro-netanyahu-opposizione.jpg",
+    "w": 1600,
+    "h": 1068,
+    "cap": "Gadi Eisenkot, nuovo primo ministro di Israele.",
+    "artist": "Yahav Trudler",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "manovra-accordo-condono-cosa-cambia": {
+    "file": "assets/foto/manovra-accordo-condono-cosa-cambia.jpg",
+    "w": 1600,
+    "h": 1083,
+    "cap": "Palazzo Chigi, a Roma, sede del governo.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "ue-india-accordo-libero-scambio-cosa-cambia": {
+    "file": "assets/foto/ue-india-accordo-libero-scambio-cosa-cambia.jpg",
+    "w": 1280,
+    "h": 768,
+    "cap": "Bruxelles vista dal Mont des Arts.",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "ucraina-tregua-natale-scambio-prigionieri": {
+    "file": "assets/foto/ucraina-tregua-natale-scambio-prigionieri.jpg",
+    "w": 1600,
+    "h": 855,
+    "cap": "Il quartier generale della Nato a Bruxelles.",
+    "artist": "Ad Meskens",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "spagna-pp-vox-programma-o-ministeri": {
+    "file": "assets/foto/spagna-pp-vox-programma-o-ministeri.jpg",
+    "w": 1280,
+    "h": 854,
+    "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, a Madrid.",
+    "artist": "Harvey Barrison",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
+    "lic": "CC BY-SA 2.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
+  },
+  "nuovo-codice-della-strada-multe-consiglio-di-stato": {
+    "file": "assets/foto/nuovo-codice-della-strada-multe-consiglio-di-stato.jpg",
+    "w": 1280,
+    "h": 853,
+    "cap": "Un varco elettronico di accesso alla Ztl di Roma.",
+    "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+    "page": "https://commons.wikimedia.org/wiki/File:ZTL_Rome_04_2016_6062.JPG",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "lockerbie-pan-am-103-38-anni-processo": {
+    "file": "assets/foto/lockerbie-pan-am-103-38-anni-processo.jpg",
+    "w": 1280,
+    "h": 1920,
+    "cap": "Il memoriale per le vittime a terra del volo Pan Am 103, nello Sherwood Garden di Lockerbie.",
+    "artist": "Balon Greyjoy",
+    "page": "https://commons.wikimedia.org/wiki/File:20210815_Lockerbie_Memorial-8773.jpg",
+    "lic": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/deed.it"
+  },
+  "manovra-2027-cosa-cambia-per-te-fiducia-camera": {
+    "file": "assets/foto/manovra-2027-cosa-cambia-per-te-fiducia-camera.jpg",
+    "w": 960,
+    "h": 1053,
+    "cap": "Palazzo Montecitorio, sede della Camera dei deputati.",
+    "artist": "DellaGherardesca",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "lic": "CC BY 4.0",
+    "licurl": "https://creativecommons.org/licenses/by/4.0/deed.it"
+  },
+  "ucraina-tregua-natale-regge-ponte-crimea-negoziati": {
+    "file": "assets/foto/ucraina-tregua-natale-regge-ponte-crimea-negoziati.jpg",
+    "w": 1280,
+    "h": 627,
+    "cap": "Il Cremlino di Mosca visto dalla Moscova.",
+    "artist": "Diego Delso",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
+    "lic": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+  },
+  "spagna-cortes-alvarez-de-toledo-presidente-congresso": {
+    "file": "assets/foto/spagna-cortes-alvarez-de-toledo-presidente-congresso.jpg",
+    "w": 1280,
+    "h": 720,
+    "cap": "Uno dei leoni di bronzo all'ingresso del Palazzo delle Cortes, sede del Congresso dei deputati, a Madrid.",
+    "artist": "Harvey Barrison",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_2015_10_24_2565_(26241112890).jpg",
+    "lic": "CC BY-SA 2.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/2.0/deed.it"
+  }
 }
