@@ -17,3 +17,4 @@ Da decidere: pagina LinkedIn (era prevista per il weekend 19-20/12); contatore v
 - Taglio: "l'ultima manovra prima delle elezioni" (non "l'ultima del governo Meloni": è una previsione).
 - Struttura: hook in 2 secondi; il conto in tasca con 3-4 profili concreti (dipendente 55mila euro, famiglia con neonato, Quota 64, cartelle); bilancio di legislatura delle manovre Meloni 2022-2026 con numeri e timeline (Irpef, cuneo, deficit, pensioni); giudizi di governo, opposizioni, Upb, Banca d'Italia, Corte dei conti; domanda finale. Circa 2 minuti, carosello dedicato, articolo-guida più lungo.
 - Ricerca sul bilancio di legislatura da preparare in anticipo (cartella /home/claude/manovra_legge).
+- 24/12: voto finale al Senato atteso martedì 29 dicembre (commissione il 27, aula dal 28, eventuale prosecuzione il 30). Il video speciale esce il 29 al posto del tema di quel giorno. Ricerca in _produzione/manovra_legge/ricerca.md.
