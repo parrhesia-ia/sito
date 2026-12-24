@@ -15,7 +15,7 @@ def S(sub, spk=None, name="scena"):
     return (sub, spk if spk else sub, name)
 
 def _st(seg):
-    return 0.0 if seg["t0"] <= 0.001 else seg["t0"] - m.GAP / 2
+    return 0.0 if abs(seg["t0"] - m.START) < 1e-6 else seg["t0"] - m.GAP / 2
 
 def wstart(seg, word):
     """Tempo locale (come lt) in cui si pronuncia la prima parola del sottotitolo che contiene `word`."""
