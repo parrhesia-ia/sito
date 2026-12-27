@@ -1,4 +1,4 @@
-# Scaletta proposta 28 dicembre 2026 - 3 gennaio 2027 (da confermare)
+# Scaletta proposta 28 dicembre 2026 - 3 gennaio 2027 (confermata dall'utente il 27/12)
 
 | Giorno | Tema | Perché ora |
 |---|---|---|
