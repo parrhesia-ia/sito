@@ -61,3 +61,10 @@
 - https://www.nicolaporro.it/economia-finanza/ef-economia/manovra-2027-giorgetti-audizione-dpfp-clausola-nec-deficit/
 - https://www.avvenire.it/politica/il-verdetto-sui-conti-pubblici-per-leuropa-litalia-resta-sotto-osservazione-meloni-una-beffa_107466
 - https://www.oecd.org/it/publications/studi-economici-dell-ocse-italia-2026_fea691db-it.html
+
+## Verifiche del 29/12/2026
+- Crescita: Istat (22/9/2026) Pil +1,0% 2023, +1,1% 2024 (rivisto da 0,7/0,8), +0,6% 2025. VERIFICATO.
+- Deficit/Pil serie attuale Istat: 8,1% 2022, 7,1% 2023, 3,4% 2024, 3,1% 2025. VERIFICATO (il 7,2% era la stima 2024, poi 7,4, ora 7,1).
+- Debito/Pil 2025: 136,7% dopo la revisione del Pil nominale (Dpfp 2026), non 137,1%.
+- Pressione fiscale 42,9% nel 2025 (42,2% nel 2024). VERIFICATO.
+- Citazioni verificate: Corte dei conti «Si tratta, in conclusione, di una manovra, nel complesso, prudente»; Upb (Ansa) «Usufruisce del beneficio l'89% dei dirigenti (444 euro in media), il 12% degli impiegati (52 euro) e l'1% degli operai (4 euro)»; Banca d'Italia (Teleborsa) «Nel suo insieme, stimiamo che la legge di bilancio aumenti il reddito disponibile delle famiglie, ancorché in modo contenuto...».
